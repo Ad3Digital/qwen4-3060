@@ -1,0 +1,6 @@
+qwen4-3060
+*.o
+*.log
+.DS_Store
+__pycache__/
+*.pyc
